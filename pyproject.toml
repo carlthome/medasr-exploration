@@ -1,7 +1,7 @@
 [project]
 name = "medasr-exploration"
 version = "0.1.0"
-description = "Add your description here"
+description = "Exploring Google's MedASR medical speech recognition model."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
